@@ -1,4 +1,4 @@
 ### Pasos
  1.- xxxx
 
-luego ``npm install
+luego `npm install`
